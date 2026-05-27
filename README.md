@@ -1,191 +1,168 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=6E40C9&center=true&vWidth=600&width=600&lines=Hi+there%2C+I'm+%5BYour+Name%5D+%F0%9F%91%8B;Computer+Science+Student;Aspiring+Software+Developer;Open+Source+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00C2FF&center=true&vWidth=700&lines=Hi+there%2C+I'm+Sutharsanan+J+%F0%9F%91%8B;Embedded+Systems+Developer;IoT+%26+Backend+Engineering+Enthusiast;ESP32+%7C+REST+APIs+%7C+Real-Time+Systems" />
 </h1>
 
 <p align="center">
-  <a href="https://linkedin.com/in/yourprofile"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:youremail@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://yourportfolio.dev"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=yourusername&style=for-the-badge&color=6E40C9" />
+  <a href="https://www.linkedin.com/in/sutharsanan-j">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+
+  <a href="mailto:sutharsanan2005@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+
+  <a href="https://github.com/sutharsanan2005-pixel">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+
+  <img src="https://komarev.com/ghpvc/?username=sutharsanan2005-pixel&style=for-the-badge&color=blue"/>
 </p>
 
 ---
 
-## 🙋‍♂️ About Me
+# 👨‍💻 About Me
 
 ```yaml
-name       : "Your Name"
-location   : "Your City, Country"
-education  : "B.Tech / B.Sc Computer Science — [University Name] (20XX–20XX)"
-interests  : ["Web Development", "Open Source", "Problem Solving", "Cloud Computing"]
-currently  : "Looking for internships & entry-level opportunities 🚀"
-fun_fact   : "I debug with console.log and I'm not ashamed 😄"
+name       : "Sutharsanan J"
+location   : "Puducherry, India"
+education  : "B.Tech ECE — Sri Manakula Vinayagar Engineering College"
+cgpa       : "8.09 / 10.0"
+interests  : ["Embedded Systems", "IoT", "Backend APIs", "Cloud Analytics"]
+currently  : "Learning Spring Boot, FreeRTOS, and API-driven system design"
 ```
 
 ---
 
-## 🛠️ Tech Stack
+# 🚀 Technical Skills
 
-**Languages**
+## Programming Languages
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Embedded C](https://img.shields.io/badge/Embedded_C-00599C?style=flat-square)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-**Frameworks & Libraries**
+---
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+## Embedded Systems & IoT
 
-**Databases & Cloud**
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
+![UART](https://img.shields.io/badge/UART-000000?style=flat-square)
+![SPI](https://img.shields.io/badge/SPI-00599C?style=flat-square)
+![I2C](https://img.shields.io/badge/I2C-006400?style=flat-square)
+![GPIO](https://img.shields.io/badge/GPIO-800080?style=flat-square)
 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+---
+
+## Backend & Databases
+
+![REST API](https://img.shields.io/badge/REST_API-FF6C37?style=flat-square)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
-**Tools & Workflow**
+---
+
+## Tools & Platforms
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 
 ---
 
-## 🚀 Featured Projects
+# 📌 Featured Projects
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3 align="center">📦 Project One</h3>
-      <p align="center">
-        <a href="https://github.com/yourusername/project-one">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=yourusername&repo=project-one&theme=tokyonight" />
-        </a>
-      </p>
-      <p align="center">A full-stack web app built with React & Node.js. Features JWT auth, REST API, and MongoDB. Deployed on Vercel.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react" />
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center">🧠 Project Two</h3>
-      <p align="center">
-        <a href="https://github.com/yourusername/project-two">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=yourusername&repo=project-two&theme=tokyonight" />
-        </a>
-      </p>
-      <p align="center">A machine learning model that predicts [X] with 92% accuracy. Built with Python, scikit-learn, and deployed via Flask.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-        <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3 align="center">🌐 Project Three</h3>
-      <p align="center">
-        <a href="https://github.com/yourusername/project-three">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=yourusername&repo=project-three&theme=tokyonight" />
-        </a>
-      </p>
-      <p align="center">CLI tool that automates [task]. Written in Python with 200+ GitHub stars. Featured in Dev.to article.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/github/stars/yourusername/project-three?style=flat-square&color=yellow" />
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center">📱 Project Four</h3>
-      <p align="center">
-        <a href="https://github.com/yourusername/project-four">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=yourusername&repo=project-four&theme=tokyonight" />
-        </a>
-      </p>
-      <p align="center">Mobile-first responsive web app using Next.js and Tailwind. Integrated Google Maps API and Supabase backend.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
-      </p>
-    </td>
-  </tr>
-</table>
+## 🔹 PCB-Based Water Quality Monitoring System
+
+- ESP32-based IoT monitoring platform using pH, TDS, and turbidity sensors
+- Implemented real-time cloud analytics using ThingSpeak
+- Improved sensing accuracy through calibration and signal filtering
 
 ---
 
-## 🌱 Open Source Contributions
+## 🔹 Hazard Detection and Alert System
 
-| Repository | Contribution | Status |
-|---|---|---|
-| [facebook/react](https://github.com/facebook/react) | Fixed typo in documentation | ✅ Merged |
-| [public-apis/public-apis](https://github.com/public-apis/public-apis) | Added 3 new API entries | ✅ Merged |
-| [yourusername/oss-project](https://github.com/yourusername/oss-project) | Feature: [describe it briefly] | 🔄 In Review |
-
-> 💡 I actively participate in **Hacktoberfest** and look for `good first issue` labels to contribute.
+- Real-time monitoring system using ESP32, MQ-2, and DHT22 sensors
+- Implemented interrupt-driven alert logic and offline monitoring workflows
+- Reduced false alerts using optimized threshold detection
 
 ---
 
-## 📊 GitHub Stats
+## 🔹 Employee Database Management System
+
+- Relational database system using MySQL
+- Implemented CRUD operations, SQL JOINs, and payroll management workflows
+- Designed normalized database schema with foreign key relationships
+
+---
+
+## 🔹 Rail Infrastructure KPI Dashboard
+
+- Built KPI dashboards and reporting workflows for infrastructure analytics
+- Developed visualization and stakeholder reporting systems using Excel
+- Improved centralized project monitoring and operational visibility
+
+---
+
+# 📜 Certifications
+
+- Cisco CCNA — Networking Fundamentals
+- Microchip University — Embedded Systems & Microcontroller Programming
+- AWS Solutions Architecture Job Simulation
+- Deloitte Data Analytics Job Simulation
+- Electronic Arts Software Engineering Job Simulation
+- MongoDB Database Fundamentals
+
+---
+
+# 🌱 Currently Learning
+
+- Spring Boot
+- REST API Development
+- FreeRTOS
+- ESP-IDF
+- Backend System Design
+- Cloud-Integrated IoT Platforms
+
+---
+
+# 📊 GitHub Stats
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=yourusername&theme=tokyonight&hide_border=true" />
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=sutharsanan2005-pixel&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=sutharsanan2005-pixel&theme=tokyonight&hide_border=true"/>
+
 </p>
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sutharsanan2005-pixel&layout=compact&theme=tokyonight&hide_border=true"/>
+
 </p>
 
 ---
 
-## 🏆 Achievements & Certifications
+# 📫 Connect With Me
 
-- 🥇 **[Hackathon Name]** — 1st Place, [Year] · *Built [brief description] in 24 hours*
-- 📜 **AWS Cloud Practitioner** — Amazon Web Services, [Year]
-- 📜 **Meta Front-End Developer** — Coursera, [Year]
-- ⭐ **LeetCode** — Solved [X]+ problems · [Rating/Badge]
-- 🎓 **CGPA: X.X / 10** — [University Name]
+<p align="center">
+
+<a href="https://www.linkedin.com/in/sutharsanan-j">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="mailto:sutharsanan2005@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail"/>
+</a>
+
+</p>
 
 ---
 
-## 📈 Coding Activity
+# ⚡ Engineering Mindset
 
-<!--START_SECTION:waka-->
-> *(Connect [WakaTime](https://wakatime.com) to show live coding activity here)*
-<!--END_SECTION:waka-->
-
----
-
-## 📬 Let's Connect
-
-<p align="center">
-  I'm <strong>actively seeking internships and entry-level roles</strong> in software development.<br/>
-  Feel free to reach out — I respond within 24 hours! 🚀
-</p>
-
-<p align="center">
-  <a href="https://linkedin.com/in/yourprofile">
-    <img src="https://img.shields.io/badge/Let's_connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="mailto:youremail@gmail.com">
-    <img src="https://img.shields.io/badge/Drop_me_an_email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=6E40C9&height=80&section=footer" />
-</p>
+> Building systems where hardware, firmware, APIs, and cloud analytics work together seamlessly.
