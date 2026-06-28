@@ -25,6 +25,39 @@ fun_fact   : "I optimize firmware at the register level and debug with an oscill
 
 ---
 
+## 🖥️ Interactive Terminal Portfolio
+
+<p align="center">
+  <a href="https://sutharsanan2005-pixel.github.io/portfolio">
+    <img src="https://img.shields.io/badge/▶_Launch_Terminal_Portfolio-0a0a0a?style=for-the-badge&logo=gnometerminal&logoColor=00ff41&labelColor=0a0a0a&color=00ff41" alt="Terminal Portfolio" />
+  </a>
+</p>
+
+> ⚡ A hacker-aesthetic, terminal-inspired portfolio built with pure HTML/CSS/JS — featuring glitch animations, scanline overlays, animated skill bars, and a retro CRT feel. No frameworks. No dependencies. Just raw web tech.
+
+```
+root@portfolio:~$ ./sutharsanan_j.exe
+> Booting system...
+> Loading: Projects | Skills | Certifications | Contact
+> Status: ONLINE ✓
+```
+
+<p align="center">
+  <a href="https://sutharsanan2005-pixel.github.io/portfolio">
+    <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0a0a,100:0f1f0f&height=120&text=🖥️%20TERMINAL%20PORTFOLIO&fontColor=00ff41&fontSize=28&fontAlignY=50&desc=Click%20to%20launch%20→&descAlignY=75&descFontColor=00aa2a&descFontSize=14" alt="Terminal Portfolio Preview" />
+  </a>
+</p>
+
+**Portfolio Features:**
+- 🟢 Glitch name animation & scanline CRT overlay
+- 📊 Animated skill progress bars (Embedded C, Python, Java, AWS...)
+- 🚀 6 featured projects with metrics
+- 📜 Certifications grid (CCNA, Microchip, AWS, NPTEL...)
+- 📬 Contact form with terminal-style submission
+- ⚡ Zero dependencies — pure vanilla HTML/CSS/JS
+
+---
+
 ## 🛠️ Tech Stack
 
 **Embedded & IoT**
