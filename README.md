@@ -13,7 +13,7 @@
 - 🎓 B.Tech ECE @ Sri Manakula Vinayagar Engineering College (2023–2027)
 - 📜 **CCNA Certified** — Cisco Certified Network Associate
 - 🛠️ I debug firmware with an oscilloscope and optimize at the register level
-- 👨‍💻 All my projects: [github.com/sutharsanan2005-pixel](https://github.com/sutharsanan2005-pixel)
+- 👨‍💻 All my projects: [sutharsanan-j-portfolio.netlify.app](https://sutharsanan-j-portfolio.netlify.app/)
 - 📫 Reach me at **sutharsanan2005@gmail.com**
 - 📱 **+91-6383763490**
 - 🚀 Actively seeking internships in **Embedded Systems / IoT / Software Development**
