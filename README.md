@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://linkedin.com/in/sutharsanan-j"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:sutharsanan2005@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://cool-gnome-9f18c6.netlify.app/#about"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <!-- ADD YOUR NEW PORTFOLIO LINK HERE -->
   <img src="https://komarev.com/ghpvc/?username=sutharsanan2005-pixel&style=for-the-badge&color=0a3d6b&label=Profile+Views" />
 </p>
 
@@ -187,10 +187,7 @@ fun_fact   : "I optimize firmware at the register level and debug with an oscill
   <a href="mailto:sutharsanan2005@gmail.com">
     <img src="https://img.shields.io/badge/Drop_me_an_email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  &nbsp;
-  <a href="https://cool-gnome-9f18c6.netlify.app/#about">
-    <img src="https://img.shields.io/badge/Visit_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
+  <!-- ADD YOUR NEW PORTFOLIO BUTTON HERE -->
 </p>
 
 <p align="center">
